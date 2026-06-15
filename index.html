@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Restaurant Kosova — Shkëmbi i Kavajës, Durrës</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Hotel Kosova</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#restaurant">Restaurant</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg" style="background-image:url('https://img02.restaurantguru.com/cf07-facade-Hotel-Kosova.jpg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Mirësevini në</div>
+      <h1>Hotel Restaurant Kosova</h1>
+      <p class="hero-subtitle">Shkëmbi i Kavajës, Durrës</p>
+      <p class="hero-desc">Experience the perfect blend of comfort, traditional hospitality, and delicious cuisine on the beautiful coast of Durrës. Your home away from home.</p>
+      <a href="#contact" class="btn-primary">Rezervo Tani</a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-tag">Rreth Nesh</span>
+        <h2>Mirësevini në Hotel Kosova</h2>
+        <p>Një vend ku komforti, mikpritja dhe kuzhina tradicionale bashkohen për të krijuar përvojën e përsosur</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🛏️</div>
+          <h3>Dhoma Komforti</h3>
+          <p>Dhoma të pastra dhe të rehatshme me ajër të kondicionuar, WiFi falas dhe pamje të bukura.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🍽️</div>
+          <h3>Restaurant & Bar</h3>
+          <p>Shijoni specialitetet tradicionale shqiptare dhe ndërkombëtare në restorantin tonë me ambiente të këndshme.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏖️</div>
+          <h3>Pranë Plazhit</h3>
+          <p>Vetëm disa minuta larg nga plazhi i Shkëmbit të Kavajës, një nga më të bukurit në bregdetin shqiptar.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎉</div>
+          <h3>Evente & Festa</h3>
+          <p>Organizojmë dasma, festa familjare dhe evente korporative me menu të personalizuara.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="rooms">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-tag">Akomodimi</span>
+        <h2>Dhomat Tona</h2>
+        <p>Dhoma komforti me çmime të favorshme për çdo buxhet</p>
+      </div>
+      <div class="rooms-grid">
+        <div class="room-card">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600&h=400&fit=crop" alt="Dhomë Standard" class="room-image" loading="lazy">
+          <div class="room-info">
+            <span class="room-category">Standard</span>
+            <h3>Dhomë Standard</h3>
+            <div class="room-features">
+              <span>🌬️ A/C</span>
+              <span>📶 WiFi</span>
+              <span>📺 TV</span>
+            </div>
+            <p>Dhomë komforti me dy krevate, banjo private, ajër të kondicionuar dhe WiFi falas.</p>
+            <span class="price">Nga €30/natë</span>
+          </div>
+        </div>
+        <div class="room-card">
+          <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600&h=400&fit=crop" alt="Dhomë Double" class="room-image" loading="lazy">
+          <div class="room-info">
+            <span class="room-category">Double</span>
+            <h3>Dhomë Double</h3>
+            <div class="room-features">
+              <span>🌬️ A/C</span>
+              <span>📶 WiFi</span>
+              <span>🛁 Banjo</span>
+            </div>
+            <p>Dhomë e bollshme me krevat dopio, pamje nga deti dhe të gjitha lehtësirat moderne.</p>
+            <span class="price">Nga €40/natë</span>
+          </div>
+        </div>
+        <div class="room-card">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&h=400&fit=crop" alt"Dhomë Familjare" class="room-image" loading="lazy">
+          <div class="room-info">
+            <span class="room-category">Familjare</span>
+            <h3>Dhomë Familjare</h3>
+            <div class="room-features">
+              <span>👨‍👩‍👧‍👦 Familjare</span>
+              <span>🌬️ A/C</span>
+              <span>🍳 Mëngjes</span>
+            </div>
+            <p>Ideale për familje, me hapësirë të bollshme, krevatë shtesë dhe mëngjes të përfshirë.</p>
+            <span class="price">Nga €50/natë</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="restaurant">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-tag">Restaurant</span>
+        <h2>Restorant & Bar</h2>
+        <p>Shijoni specialitetet më të mira të kuzhinës shqiptare dhe ndërkombëtare</p>
+      </div>
+      <div class="restaurant-showcase">
+        <div class="restaurant-text">
+          <h3>Restoranti Ynë</h3>
+          <p>Restoranti ynë ofron një përvojë unike gastronomike me specialitete tradicionale shqiptare, peshk të freskët, dhe një përzgjedhje të gjerë të pjatave ndërkombëtare. Ambienti i këndshëm dhe stafi ynë mikpritës do të bëjnë që çdo vakt të jetë i veçantë.</p>
+          <div class="restaurant-hours">
+            <span>🍳 Mëngjesi: 07:00 – 10:30</span>
+            <span>🥗 Dreka: 12:00 – 15:00</span>
+            <span>🍽ë Darka: 18:00 – 23:00</span>
+            <span>🍺 Bar: 08:00 – 24:00</span>
+          </div>
+          <div class="menu-preview">
+            <h4>Specialitetet Tona</h4>
+            <div class="menu-items">
+              <div class="menu-item"><span>Qofte të Fërguara</span><span class="menu-price">€6</span></div>
+              <div class="menu-item"><span>Tavë Kosi</span><span class="menu-price">€8</span></div>
+              <div class="menu-item"><span>Peshk i Pjekur në Skarë</span><span class="menu-price">€12</span></div>
+              <div class="menu-item"><span>Mish i Pjekur në Tavë</span><span class="menu-price">€10</span></div>
+              <div class="menu-item"><span>Byrek me Spinaq</span><span class="menu-price">€5</span></div>
+              <div class="menu-item"><span>Saladë Kosova</span><span class="menu-price">€4</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="restaurant-image">
+          <img src="https://img.restaurantguru.com/r308-Hotel-Restaurant-Kosova-seafood.jpg" alt="Restoranti ynë" loading="lazy" style="width:100%;height:100%;min-height:400px;object-fit:cover;border-radius:16px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="gallery">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-tag">Galeria</span>
+        <h2>Hapësirat Tona</h2>
+        <p>Një udhëtim vizual nëpër Hotel Kosova</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://img02.restaurantguru.com/cf07-facade-Hotel-Kosova.jpg" alt="Fasada e Hotel Kosova" loading="lazy">
+          <span class="gallery-label">Fasada e Hotelit</span>
+        </div>
+        <div class="gallery-item">
+          <img src="https://img02.restaurantguru.com/c0b6-Hotel-Restaurant-Kosova-Durres-exterior.jpg" alt="Eksterieri" loading="lazy">
+          <span class="gallery-label">Pamja e Jashtme</span>
+        </div>
+        <div class="gallery-item">
+          <img src="https://img02.restaurantguru.com/c54d-Hotel-Restaurant-Kosova-Durres-facade.jpg" alt="Fasada" loading="lazy">
+          <span class="gallery-label">Fasada Kryesore</span>
+        </div>
+        <div class="gallery-item">
+          <img src="https://img02.restaurantguru.com/c97e-Restaurant-Hotel-Kosova-food.jpg" alt="Ushqimi" loading="lazy">
+          <span class="gallery-label">Specialitetet Tona</span>
+        </div>
+        <div class="gallery-item">
+          <img src="https://img02.restaurantguru.com/cbb4-Restaurant-Hotel-Kosova-exterior-1.jpg" alt="Eksterieri 2" loading="lazy">
+          <span class="gallery-label">Ambientet e Jashtme</span>
+        </div>
+        <div class="gallery-item">
+          <img src="https://img02.restaurantguru.com/cf9f-Hotel-Kosova-Durres-exterior.jpg" alt="Hotel Kosova" loading="lazy">
+          <span class="gallery-label">Hotel Kosova</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="location">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-tag">Lokacioni</span>
+        <h2>Na Gjeni</h2>
+        <p>Shkëmbi i Kavajës, Durrës — Vetëm 30 minuta nga Aeroporti i Tiranës</p>
+      </div>
+      <div class="location-content">
+        <div class="location-info">
+          <div class="location-detail">
+            <h4>📍 Adresa</h4>
+            <p>SH4, Shkëmbi i Kavajës, Durrës, Shqipëri</p>
+          </div>
+          <div class="location-detail">
+            <h4>🚗 Nga Aeroporti i Tiranës</h4>
+            <p>30 minuta me makinë përmes autostradës SH2</p>
+          </div>
+          <div class="location-detail">
+            <h4>🏖ë Plazhi</h4>
+            <p>Vetëm disa metra larg nga plazhi i Shkëmbit të Kavajës</p>
+          </div>
+          <div class="location-detail">
+            <h4>🏛ë Atraskione Pranë</h4>
+            <p>Amfiteatri i Durrësit, Kulla Veneciane, Kalaja e Durrësit</p>
+          </div>
+          <a href="https://maps.app.goo.gl/nvb2hB29pSA5LFA88" target="_blank" class="btn-primary" style="display:inline-flex;margin-top:1rem;">Hape në Google Maps</a>
+        </div>
+        <div class="location-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.5!2d19.5125!3d41.2834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sHotel%20Restaurant%20Kosova!5e0!3m2!1sen!2s!4v1" width="100%" height="400" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-tag">Kontakt</span>
+        <h2>Rezervo Tani</h2>
+        <p>Na kontaktoni për të rezervuar dhomën tuaj ose për çdo informacion</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-detail">
+            <h4>📞 Telefon</h4>
+            <p><a href="tel:+38344723109" style="color:#ccc;text-decoration:none;">+383 44 723 109</a></p>
+            <p><a href="tel:+38345627250" style="color:#ccc;text-decoration:none;">+383 45 627 250</a></p>
+            <p><a href="tel:+38344633556" style="color:#ccc;text-decoration:none;">+383 44 633 556</a></p>
+          </div>
+          <div class="contact-detail">
+            <h4>✉ë Email</h4>
+            <p><a href="mailto:hotelrestaurantkosova@gmail.com" style="color:#ccc;text-decoration:none;">hotelrestaurantkosova@gmail.com</a></p>
+          </div>
+          <div class="contact-detail">
+            <h4>📍 Adresa</h4>
+            <p>SH4, Shkëmbi i Kavajës, Durrës, Shqipëri</p>
+          </div>
+          <div class="contact-detail">
+            <h4>🕐 Check-in / Out</h4>
+            <p>Check-in: 14:00 | Check-out: 12:00</p>
+          </div>
+          <div class="contact-detail">
+            <h4>💬 Na gjeni në</h4>
+            <p>
+              <a href="https://www.facebook.com/HotelRestaurantKosova" target="_blank" style="color:#c9a84c;text-decoration:none;">Facebook</a>
+            </p>
+          </div>
+        </div>
+        <form class="contact-form" id="reservationForm">
+          <input type="text" placeholder="Emri i Plotë" required>
+          <input type="email" placeholder="Email Adresa" required>
+          <input type="tel" placeholder="Numri i Telefonit" required>
+          <div class="form-row">
+            <input type="date" required>
+            <input type="date" required>
+          </div>
+          <select required>
+            <option value="">Lloji i Dhomës</option>
+            <option>Dhomë Standard</option>
+            <option>Dhomë Double</option>
+            <option>Dhomë Familjare</option>
+          </select>
+          <textarea rows="3" placeholder="Kërkesa të Veçanta"></textarea>
+          <button type="submit" class="btn-primary" style="width:100%;">Dërgo Rezervimin</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-col">
+        <h3>Hotel Restaurant Kosova</h3>
+        <p>Mirësevini në Hotel Restaurant Kosova në Shkëmbin e Kavajës, Durrës. Ne ofrojmë akomodim komfort, kuzhinë tradicionale dhe mikpritje të ngrohtë për të gjithë vizitorët tanë.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Linke</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#rooms">Dhomat</a></li>
+          <li><a href="#restaurant">Restoranti</a></li>
+          <li><a href="#gallery">Galeria</a></li>
+          <li><a href="#location">Lokacioni</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <p>SH4, Shkëmbi i Kavajës, Durrës<br>
+        <a href="tel:+38344723109" style="color:#666;text-decoration:none;">+383 44 723 109</a><br>
+        <a href="mailto:hotelrestaurantkosova@gmail.com" style="color:#666;text-decoration:none;">hotelrestaurantkosova@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Hotel Restaurant Kosova. Të gjitha të drejtat e rezervuara.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('active');
+    });
+    document.getElementById('reservationForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Faleminderit! Do t\'ju kontaktojmë së shpejti për të konfirmuar rezervimin tuaj.');
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', function() {
+        document.getElementById('navLinks').classList.remove('active');
+      });
+    });
+    window.addEventListener('scroll', function() {
+      var navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.style.background = 'rgba(13,13,13,0.95)';
+        navbar.style.borderBottom = '1px solid rgba(201,168,76,0.2)';
+      } else {
+        navbar.style.background = 'rgba(13,13,13,0.8)';
+        navbar.style.borderBottom = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
